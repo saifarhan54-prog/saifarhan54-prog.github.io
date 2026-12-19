@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saif Ali — AI, Robotics & Kinetic Web</title>
+  <meta name="description" content="Saif Ali — Co-Founder @Faravoid. Building AI Systems, Computer Vision, Autonomous Robotics & Kinetic Web Experiences." />
+  <meta property="og:title" content="Saif Ali — Portfolio" />
+  <meta property="og:description" content="Co-Founder @Faravoid | AI Systems, Computer Vision, Robotics & Full-Stack" />
+  <meta property="og:image" content="https://saifarhan54-prog.github.io/assets/saifarhan54-prog.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  <div class="grid-bg"></div>
+
+  <!-- Minimal Floating Nav -->
+  <header class="nav">
+    <a href="#top" class="brand magnetic">
+      <span class="pulse"></span>
+      <span>SAIF.ALI</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#work" class="magnetic">Builds</a>
+      <a href="#repos" class="magnetic">GitHub</a>
+      <a href="#telemetry" class="magnetic">F1</a>
+      <a href="https://www.faravoid.in" target="_blank" rel="noopener" class="nav-cta magnetic">Faravoid ↗</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero reveal">
+      <div class="pill">
+        <span class="pulse"></span>
+        <span>CO-FOUNDER @ FARAVOID // GUWAHATI, IN</span>
+      </div>
+      <h1 class="hero-title">
+        Building <span class="grad">AI Systems</span>,<br />
+        Autonomous Robotics &amp;<br />
+        Kinetic Web.
+      </h1>
+      <p class="hero-sub">
+        Computer Science &amp; Engineering undergraduate shipping real-time computer vision backends,
+        wearable LiDAR hardware, autonomous surface vessels, and motion-first digital products.
+      </p>
+      <div class="hero-actions">
+        <a href="#work" class="btn primary magnetic">Explore Flagship Builds</a>
+        <a href="https://github.com/saifarhan54-prog" target="_blank" rel="noopener" class="btn ghost magnetic">GitHub Profile ↗</a>
+        <a href="https://www.linkedin.com/in/saif-ali-233534406" target="_blank" rel="noopener" class="btn ghost magnetic">LinkedIn ↗</a>
+      </div>
+
+      <div class="metrics-strip">
+        <div class="metric">
+          <span class="metric-val">05+</span>
+          <span class="metric-lbl">Flagship Systems</span>
+        </div>
+        <div class="metric">
+          <span class="metric-val">204K</span>
+          <span class="metric-lbl">ML Training Records</span>
+        </div>
+        <div class="metric">
+          <span class="metric-val">180°</span>
+          <span class="metric-lbl">Wearable ToF LiDAR FOV</span>
+        </div>
+        <div class="metric">
+          <span class="metric-val" id="repoCountMetric">--</span>
+          <span class="metric-lbl">Public GitHub Repos</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cuberto-Inspired Interactive Elastic String -->
+    <div class="string-wrap" id="stringWrap" title="Swipe across to pluck">
+      <svg id="elasticSvg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path id="elasticPath" d="M 0 60 Q 600 60 1200 60" stroke="url(#strGrad)" stroke-width="2" fill="none" />
+        <defs>
+          <linearGradient id="strGrad" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#FF2E4C" stop-opacity="0.2" />
+            <stop offset="50%" stop-color="#FF2E4C" />
+            <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.2" />
+          </linearGradient>
+        </defs>
+      </svg>
+      <span class="string-hint">SWIPE STRING</span>
+    </div>
+
+    <!-- Flagship Showcase with Custom 1280x640 Thumbnails -->
+    <section id="work" class="section reveal">
+      <div class="section-head">
+        <span class="kicker">// 01 — FLAGSHIP BUILDS</span>
+        <h2>Selected Engineering &amp; Product Work</h2>
+      </div>
+
+      <div class="bento-grid">
+        <article class="card featured">
+          <a href="https://www.faravoid.in" target="_blank" rel="noopener" class="card-media">
+            <img src="./assets/Faravoid.png" alt="Faravoid Studio" loading="lazy" />
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge red">STUDIO</span>
+              <a href="https://www.faravoid.in" target="_blank" rel="noopener" class="card-link">faravoid.in ↗</a>
+            </div>
+            <h3>Faravoid</h3>
+            <p>Creative technology-integration startup crafting kinetic websites, custom workflow automations, and full-stack digital systems for modern businesses.</p>
+            <div class="tags"><span>Full-Stack</span><span>Kinetic UI</span><span>Automation</span><span>React</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <a href="https://github.com/saifarhan54-prog/CIVIS" target="_blank" rel="noopener" class="card-media">
+            <img src="./assets/CIVIS.png" alt="CIVIS Computer Vision" loading="lazy" />
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge cyan">COMPUTER VISION</span>
+              <a href="https://github.com/saifarhan54-prog/CIVIS" target="_blank" rel="noopener" class="card-link">Repo ↗</a>
+            </div>
+            <h3>CIVIS</h3>
+            <p>Real-time CCTV surveillance analytics backend combining YOLOv8 detection, custom IoU tracking, EasyOCR extraction, and FastAPI.</p>
+            <div class="tags"><span>Python</span><span>YOLOv8</span><span>FastAPI</span><span>EasyOCR</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <a href="https://github.com/saifarhan54-prog" target="_blank" rel="noopener" class="card-media">
+            <img src="./assets/AI-Rainfall-Prediction.png" alt="AI Rainfall Prediction" loading="lazy" />
+          </a>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge blue">MACHINE LEARNING</span>
+              <a href="https://github.com/saifarhan54-prog" target="_blank" rel="noopener" class="card-link">GitHub ↗</a>
+            </div>
+            <h3>AI Rainfall Decision System</h3>
+            <p>State-level precipitation forecasting &amp; risk app trained on 204,876 IMD records (0.909 ROC-AUC) with FastAPI and Leaflet.js mapping.</p>
+            <div class="tags"><span>Scikit-learn</span><span>FastAPI</span><span>Leaflet.js</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="./assets/Infra-Reach.png" alt="Infra Reach Hardware" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge amber">WEARABLE HARDWARE</span>
+              <span class="card-link muted">Prototype</span>
+            </div>
+            <h3>Infra Reach (IR)</h3>
+            <p>Assistive navigation belt for visually impaired users with 4x VL53L1X Time-of-Flight LiDAR sensors (180x120° FOV), haptic drivers &amp; bone-conduction audio.</p>
+            <div class="tags"><span>ESP32-C3</span><span>VL53L1X</span><span>DRV2605L</span><span>IMU</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="./assets/Manta-Cat.png" alt="Manta-Cat Robotics" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <span class="badge green">ROBOTICS</span>
+              <span class="card-link muted">Prototype</span>
+            </div>
+            <h3>Manta-Cat</h3>
+            <p>Autonomous river-cleaning catamaran prototype featuring dual Johnson 300 RPM drives, floating bobber weir, paddle collector &amp; autonomous waste discard.</p>
+            <div class="tags"><span>Robotics</span><span>Embedded C++</span><span>Autonomous</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Live GitHub Repositories Section -->
+    <section id="repos" class="section reveal">
+      <div class="section-head">
+        <span class="kicker">// 02 — LIVE FROM GITHUB API</span>
+        <h2>All Public Repositories</h2>
+      </div>
+      <div class="repos-grid" id="reposGrid">
+        <div class="repo-skeleton">Syncing repositories from github.com/saifarhan54-prog...</div>
+      </div>
+    </section>
+
+    <!-- Live F1 2027 Pit-Wall Telemetry Strip -->
+    <section id="telemetry" class="section reveal">
+      <div class="f1-panel">
+        <div class="f1-left">
+          <div class="f1-lights">
+            <span class="f1-dot"></span><span class="f1-dot"></span><span class="f1-dot"></span><span class="f1-dot"></span><span class="f1-dot"></span>
+            <span class="f1-kicker" id="f1Round">F1 2027 PIT-WALL</span>
+          </div>
+          <h3 id="f1RaceName">Loading 2027 Session...</h3>
+          <p id="f1Circuit" class="muted">--</p>
+        </div>
+        <div class="f1-clock">
+          <div class="f1-unit"><span id="f1Days">--</span><small>DAYS</small></div>
+          <div class="f1-unit"><span id="f1Hours">--</span><small>HRS</small></div>
+          <div class="f1-unit"><span id="f1Mins">--</span><small>MIN</small></div>
+          <div class="f1-unit"><span id="f1Secs">--</span><small>SEC</small></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <strong>Saif Ali</strong> — Built natively on GitHub Pages.
+    </div>
+    <div class="footer-links">
+      <a href="https://github.com/saifarhan54-prog" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.faravoid.in" target="_blank" rel="noopener">Faravoid</a>
+      <a href="https://www.linkedin.com/in/saif-ali-233534406" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
